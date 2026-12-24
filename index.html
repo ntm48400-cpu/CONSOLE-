@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101722">
+  <title>CODE ACADEMY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- BARRE DU HAUT -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">⌘</span>
+      <span>CODE <b>ACADEMY</b></span>
+    </div>
+
+    <div class="top-actions">
+      <span class="status">● ONLINE</span>
+      <button id="saveBtn" class="top-btn">SAVE</button>
+    </div>
+  </header>
+
+  <div class="workspace">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="side-title">EXPLORER</div>
+
+      <div class="folder">▾ LANGUAGES</div>
+
+      <div class="languages">
+        <button class="lang active" data-lang="javascript">🟨 JavaScript</button>
+        <button class="lang" data-lang="html">🌐 HTML</button>
+        <button class="lang" data-lang="css">🎨 CSS</button>
+        <button class="lang" data-lang="python">🐍 Python</button>
+        <button class="lang" data-lang="cpp">⚙️ C++</button>
+        <button class="lang" data-lang="sql">🗄️ SQL</button>
+        <button class="lang" data-lang="swift">🍎 Swift</button>
+        <button class="lang" data-lang="csharp">🔷 C#</button>
+      </div>
+
+      <div class="side-title courses-title">LEARNING</div>
+
+      <button class="side-link" id="coursesBtn">▤ Mes cours</button>
+      <button class="side-link" id="projectsBtn">▣ Mes projets</button>
+      <button class="side-link" id="progressBtn">◈ Progression</button>
+
+      <div class="sidebar-bottom">
+        <div class="avatar">CA</div>
+        <div>
+          <b>Developer</b>
+          <small>Apprenti programmeur</small>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ZONE PRINCIPALE -->
+    <main class="main">
+
+      <div class="tabs">
+        <div class="tab active" id="fileTab">
+          <span id="fileIcon">JS</span>
+          <span id="fileName">main.js</span>
+          <span class="tab-dot">●</span>
+        </div>
+        <button class="run-btn" id="runBtn">▶ EXÉCUTER</button>
+      </div>
+
+      <div class="editor-heading">
+        <span>EXPLORER</span>
+        <span> / </span>
+        <span id="breadcrumb">main.js</span>
+      </div>
+
+      <section class="editor">
+        <div class="line-numbers" id="lineNumbers">1</div>
+        <textarea
+          id="codeEditor"
+          spellcheck="false"
+          autocapitalize="off"
+          autocomplete="off"
+          autocorrect="off"
+          wrap="off"
+          aria-label="Éditeur de code"
+        ></textarea>
+      </section>
+
+      <!-- CONSOLE -->
+      <section class="console-section">
+        <div class="console-header">
+          <div class="console-tabs">
+            <button class="console-tab selected">TERMINAL</button>
+            <button class="console-tab" id="clearBtn">EFFACER</button>
+          </div>
+          <span class="console-label">CODE ACADEMY TERMINAL</span>
+        </div>
+
+        <div id="consoleOutput" class="console-output">
+          <div class="console-welcome">
+            CODE ACADEMY TERMINAL v1.0<br>
+            Bienvenue dans ton environnement de développement.<br>
+            <span>Prêt à exécuter ton code.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATUS BAR -->
+      <footer class="statusbar">
+        <span id="statusLanguage">JavaScript</span>
+        <span>UTF-8</span>
+        <span>SPCK READY</span>
+        <span id="lineCount">Ln 1</span>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- COURS -->
+  <section class="learning-panel" id="learningPanel">
+    <div class="panel-top">
+      <div>
+        <span class="eyebrow">CODE ACADEMY / LEARNING</span>
+        <h2 id="panelTitle">Mes cours</h2>
+      </div>
+      <button id="closePanel">✕</button>
+    </div>
+
+    <div id="panelContent"></div>
+  </section>
+
+  <!-- APERÇU -->
+  <div class="preview-panel" id="previewPanel">
+    <div class="preview-header">
+      <b>APERÇU HTML</b>
+      <button id="closePreview">✕</button>
+    </div>
+    <iframe id="previewFrame" title="Aperçu de la page"></iframe>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
